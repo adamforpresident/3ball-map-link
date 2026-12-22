@@ -1,0 +1,3 @@
+ArenaSign0.png
+ArenaSign1.png
+ArenaSign2.png
